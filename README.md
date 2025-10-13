@@ -19,9 +19,18 @@
 <img width="1787" height="988" alt="Screenshot 2025-08-08 024448" src="https://github.com/user-attachments/assets/af6e0b5c-c7a5-46d4-b1f3-600e54b9f96a" />
 
 
+<<<<<<< HEAD
 ---
 
 ## 🔥 Key Features
+=======
+```sh
+# Clone the GitHub repository
+https://github.com/Aditya2005-ai/Indian-Startup-Analysis.git
+
+# Navigate to the project directory
+cd Indian_Startup_Analysis
+>>>>>>> a4ff5f44e38db3218ef91878238b0426e0b61c44
 
 - 📌 **KPIs Overview** – Total funding, max single round, average deal size, number of funded startups.
 - 📅 **Heatmap Calendar** – Monthly funding trends over years using a vibrant heatmap.
