@@ -28,10 +28,10 @@ Getting started with the Indian Startup Funding Data Visualization project is a 
 
 ```sh
 # Clone the GitHub repository
-git clone https://github.com/shrutibharat01/Indian_Startup_Analysis_StreamlitApp.git
+https://github.com/Aditya2005-ai/Indian-Startup-Analysis.git
 
 # Navigate to the project directory
-cd Indian_Startup_Analysis_StreamlitApp
+cd Indian_Startup_Analysis
 
 # Install the required dependencies
 pip install -r requirements.txt
